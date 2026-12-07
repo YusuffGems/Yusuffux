@@ -5,7 +5,14 @@ const Footer = () => {
   return (
     <footer className="py-8 border-t border-border">
       <div className="container text-center text-sm text-muted-foreground">
-        © {new Date().getFullYear()} YusuffGems. {t("footer.rights")}
+        © {new Date().getFullYear()}{" "}
+        <a
+          href="https://www.yusuffux.com/"
+          className="text-primary hover:underline font-medium"
+        >
+          Yusuff UX (YusuffGems)
+        </a>
+        . {t("footer.rights")}
       </div>
     </footer>
   );

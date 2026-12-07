@@ -42,10 +42,18 @@ const HeroSection = () => {
             initial={{ opacity: 0, y: 30 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ delay: 0.3 }}
-            className="text-4xl md:text-5xl lg:text-6xl font-bold mt-2 mb-4"
+            className="text-4xl md:text-5xl lg:text-6xl font-bold mt-2 mb-2"
           >
             D. Mohammed <span className="text-primary">Yusuff</span>
           </motion.h1>
+          <motion.p
+            initial={{ opacity: 0, y: 15 }}
+            animate={{ opacity: 1, y: 0 }}
+            transition={{ delay: 0.4 }}
+            className="text-sm font-heading uppercase tracking-wider text-foreground/75 mb-4"
+          >
+            Yusuff UX · Yusuffgems
+          </motion.p>
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -84,6 +92,7 @@ const HeroSection = () => {
               href="https://www.linkedin.com/in/mohammed-yusuff-b7835923b"
               target="_blank"
               rel="noopener noreferrer"
+              aria-label="D. Mohammed Yusuff on LinkedIn"
               className="w-11 h-11 rounded-full border border-border flex items-center justify-center text-primary hover:bg-primary/10 transition-all duration-300"
             >
               <Linkedin size={18} />
@@ -107,7 +116,7 @@ const HeroSection = () => {
           <div className="relative w-40 h-40 md:w-64 md:h-64 lg:w-72 lg:h-72 rounded-full overflow-hidden border-2 border-primary/50 z-10">
             <img
               src={profileAvatar}
-              alt="D. Mohammed Yusuff"
+              alt="D. Mohammed Yusuff — Yusuff UX (Yusuffgems)"
               className="w-full h-full object-cover"
             />
           </div>
